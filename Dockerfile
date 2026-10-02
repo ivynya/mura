@@ -9,4 +9,4 @@ FROM amd64/node:26-alpine as production
 WORKDIR /app
 COPY --from=builder /app/build .
 EXPOSE 3000
-CMD [ "node", "build" ]
+CMD [ "node", "." ]
