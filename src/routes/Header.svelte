@@ -1,18 +1,18 @@
 <script lang="ts">
-	import { mura } from "../lib/mura";
+	import { mura } from '../lib/mura';
 
-  function share() {
-    if (navigator.share) {
-      navigator
-        .share({
-          title: "Schedule with Ivy on Mura",
-          text: `Schedule for ${$mura.meeting_name} with ${$mura.meeting_host}`,
-          url: `https://mura.ivy.direct/${$mura.meeting_id}`,
-        })
-        .then(() => console.log("Successful share"))
-        .catch((error) => console.log("Error sharing", error));
-    }
-  }
+	function share() {
+		if (navigator.share) {
+			navigator
+				.share({
+					title: 'Schedule with Ivy on Mura',
+					text: `Schedule for ${$mura.meeting_name} with ${$mura.meeting_host}`,
+					url: `https://mura.ivy.direct/${$mura.meeting_id}`
+				})
+				.then(() => console.log('Successful share'))
+				.catch((error) => console.log('Error sharing', error));
+		}
+	}
 </script>
 
 <header>
@@ -61,54 +61,55 @@
 
 <style lang="scss">
 	header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
 		padding: 0.5rem 2.5rem;
-    padding-top: 0.35rem;
+		padding-top: 0.35rem;
 
 		h1 {
-      display: flex;
-      align-items: center;
+			display: flex;
+			align-items: center;
 			font-size: 1.5em;
 			margin: 0;
 		}
 
-    div {
-      display: flex;
-      align-items: center;
-      column-gap: 1rem;
-    }
+		div {
+			display: flex;
+			align-items: center;
+			column-gap: 1rem;
+		}
 
-    button, a {
-      background: none;
-      border: none;
-      border-radius: 0.5rem;
-      color: #f5fff1;
-      display: grid;
-      place-items: center;
+		button,
+		a {
+			background: none;
+			border: none;
+			border-radius: 0.5rem;
+			color: #f5fff1;
+			display: grid;
+			place-items: center;
 
-      font-family: inherit;
-      cursor: pointer;
-      width: 2.5rem;
-      height: 2.5rem;
+			font-family: inherit;
+			cursor: pointer;
+			width: 2.5rem;
+			height: 2.5rem;
 
-      svg {
-        height: 1.5rem;
-        width: 1.5rem;
-      }
+			svg {
+				height: 1.5rem;
+				width: 1.5rem;
+			}
 
-      &:hover {
-        color: #2EC4B6;
-      }
-    }
+			&:hover {
+				color: #2ec4b6;
+			}
+		}
 
-    @media (max-width: 768px) {
-      padding: 0.5rem 1rem;
+		@media (max-width: 768px) {
+			padding: 0.5rem 1rem;
 
-      .share {
-        display: none;
-      }
-    }
+			.share {
+				display: none;
+			}
+		}
 	}
 </style>

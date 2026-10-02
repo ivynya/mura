@@ -1,4 +1,4 @@
-import { getMura } from '$lib/api';
+import { getMura } from '#lib/api.js';
 import type { PageLoad } from './$types';
 
 // Fetching Mura doesn't work with SSR

@@ -1,6 +1,6 @@
 <script lang="ts">
-	import Footer from "./Footer.svelte";
-	import Header from "./Header.svelte";
+	import Footer from './Footer.svelte';
+	import Header from './Header.svelte';
 	interface Props {
 		children?: import('svelte').Snippet;
 	}
@@ -9,24 +9,24 @@
 </script>
 
 <div id="app">
-  <Header />
+	<Header />
 	<main>
-  {@render children?.()}
-  </main>
+		{@render children?.()}
+	</main>
 	<Footer />
 </div>
 
 <style lang="scss">
-  :global(body) {
+	:global(body) {
 		background: #011627;
 		color: #f5fff1;
-    font-family: "cartograph-cf", serif;
+		font-family: 'cartograph-cf', serif;
 
-    height: 100vh;
-    margin: 0;
-    padding: 0;
-  }
-  
+		height: 100vh;
+		margin: 0;
+		padding: 0;
+	}
+
 	#app {
 		display: flex;
 		flex-direction: column;

@@ -1,14 +1,13 @@
 {
-  "meeting_name": "Ornithologists United",
-  "meeting_desc": "Annual symposium of ornithologists",
-  "meeting_id": "ORTH",
-  "meeting_host": "Ivy",
-  "meeting_length": 5,
-  "type": "one-time",
-  "date_from": "2023-03-18T00:00:00.000Z",
-  "date_to": "2023-03-28T00:00:00.000Z",
-  "time_from": "2023-01-01T15:00:00.000Z",
-  "time_to": "2023-01-02T03:00:00.00Z",
-  "participants": [
-  ]
+	"meeting_name": "Ornithologists United",
+	"meeting_desc": "Annual symposium of ornithologists",
+	"meeting_id": "ORTH",
+	"meeting_host": "Ivy",
+	"meeting_length": 5,
+	"type": "one-time",
+	"date_from": "2023-03-18T00:00:00.000Z",
+	"date_to": "2023-03-28T00:00:00.000Z",
+	"time_from": "2023-01-01T15:00:00.000Z",
+	"time_to": "2023-01-02T03:00:00.00Z",
+	"participants": []
 }
